@@ -1,4 +1,4 @@
-### Causal Server Matches
+### Server Matches
 
 <details>
   <summary>+sermat <win/loss/draw> @mention</summary>
