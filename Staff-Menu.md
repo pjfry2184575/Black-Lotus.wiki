@@ -4,7 +4,9 @@
 ******
 > • +sermat <win/loss/draw> @mention
 
-blah 
+This is how to score a server match for a user 
 ******
 > • +sermat <win/loss/draw> - @mention
+
+This is how to score a server match for a user 
 ******
