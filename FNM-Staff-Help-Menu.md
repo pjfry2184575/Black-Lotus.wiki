@@ -4,9 +4,9 @@
 ******
 > • +offmat <win/loss/draw> @mention
 
-This is how to add Planeswalker points to a user for FNM 
+This is how to score an official match for a user for FNM 
 ******
-> • +offmat <win/loss/draw> - @mention
+> • + <win/loss/draw> - @mention
 
-This how to withdraw Planeswalker points from a user for FNM
+This is how to remove a score from an official match for a user for FNM 
 ******
