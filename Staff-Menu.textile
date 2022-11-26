@@ -1,6 +1,4 @@
-# Staff Menu 
-
-### Causal Server Matches
+Causal Server Matches
 
 <details>
   <summary>+sermat <win/loss/draw> @mention</summary>
@@ -21,19 +19,20 @@
 </details>
 
 ******
-### Moderation
+Moderation
 
-
-• ban
+<ul>
+• announcement</br>
+• ban</br>
 • unban</br>
-• kick
-• warn
-• checkwarns
-• removewarns
-• clearwarns
-• giverole
-• removerole
+• kick</br>
+• warn</br>
+• unwarn</br>
+• giverole</br>
+• removerole</br>
 • temprole
+</ul>
+
 ******
 
 
